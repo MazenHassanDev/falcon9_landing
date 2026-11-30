@@ -1,0 +1,29 @@
+# Core
+pandas
+numpy
+requests
+
+# Scraping
+beautifulsoup4
+lxml
+
+# SQL lab (%sql magic)
+ipython-sql
+prettytable
+sqlalchemy
+
+# Visualisation
+matplotlib
+seaborn
+folium
+plotly
+
+# Dashboard
+dash
+
+# Modelling
+scikit-learn
+
+# Notebooks
+jupyterlab
+ipykernel
